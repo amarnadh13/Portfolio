@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guntur Amarnadh | Web Designer &amp; Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Guntur Amarnadh — Web Designer, UI/UX Prototype Creator (Figma), and Aspiring Full-Stack Developer."
+    />
+    <meta
+      property="og:title"
+      content="Guntur Amarnadh | Web Designer &amp; Developer Portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Explore projects, skills, interactive UI/UX case studies, and resume of Guntur Amarnadh."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230072b1'/%3E%3Cstop offset='100%25' stop-color='%234ade80'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='900' font-size='34'%3EA%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons & Animations -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="preloader-lock">
+    <!-- SHARIEF-STYLE LIQUID WAVE AMARNADH PRELOADER -->
+    <aside
+      id="preloader"
+      class="preloader"
+      aria-label="Portfolio Loading Animation"
+    >
+      <div class="loader-ambient-vignette" aria-hidden="true"></div>
+
+      <button id="preloader-skip" class="preloader-skip" type="button">
+        <span>SKIP</span>
+        <kbd>ESC</kbd>
+      </button>
+
+      <div id="loader-stage" class="loader-stage-container">
+        <div class="loader-wordmark-wrap">
+          <svg
+            class="loader-wave-svg"
+            viewBox="0 0 1100 280"
+            role="img"
+            aria-label="AMARNADH"
+          >
+            <defs>
+              <linearGradient id="water-gradient-back" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.52" />
+                <stop offset="100%" stop-color="#0072b1" stop-opacity="0.72" />
+              </linearGradient>
+
+              <linearGradient id="water-gradient-front" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#4ade80" stop-opacity="0.92" />
+                <stop offset="48%" stop-color="#38bdf8" stop-opacity="0.98" />
+                <stop offset="100%" stop-color="#0072b1" stop-opacity="1" />
+              </linearGradient>
+
+              <clipPath id="amar-text-mask">
+                <text
+                  x="550"
+                  y="145"
+                  text-anchor="middle"
+                  dominant-baseline="central"
+                  class="loader-svg-text"
+                >
+                  AMARNADH
+                </text>
+              </clipPath>
+            </defs>
+
+            <!-- Base Unfilled Dark Slate Letters -->
+            <text
+              x="550"
+              y="145"
+              text-anchor="middle"
+              dominant-baseline="central"
+              class="loader-svg-text loader-svg-base"
+            >
+              AMARNADH
+            </text>
+
+            <!-- Dual Rolling Liquid Wave Fill -->
+            <g clip-path="url(#amar-text-mask)">
+              <g id="fuel-level-group" transform="translate(0, 212)">
+                <path
+                  class="wave-water-back"
+                  d="M -600 20 Q -450 0 -300 20 T 0 20 T 300 20 T 600 20 T 900 20 T 1200 20 T 1500 20 T 1800 20 L 1800 320 L -600 320 Z"
+                  fill="url(#water-gradient-back)"
+                />
+                <path
+                  class="wave-water-front"
+                  d="M -600 20 Q -450 40 -300 20 T 0 20 T 300 20 T 600 20 T 900 20 T 1200 20 T 1500 20 T 1800 20 L 1800 320 L -600 320 Z"
+                  fill="url(#water-gradient-front)"
+                />
+              </g>
+            </g>
+          </svg>
+
+          <div id="fuel-percent" class="loader-counter">loading... 0 %</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Top Scroll Progress Line -->
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div id="scroll-progress" class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Clean Minimal Navigation -->
+    <header>
+      <nav class="nav-sticky" aria-label="Primary Navigation">
+        <div class="nav-container">
+          <a href="#Home" class="logo" aria-label="Amarnadh Home">
+            <span class="logo-text">Amar<span class="logo-dot">.</span></span>
+          </a>
+
+          <div class="links" id="nav-links" role="navigation">
+            <a class="nav-link active" href="#Home">Home</a>
+            <a class="nav-link" href="#About">About</a>
+            <a class="nav-link" href="#Skills">Skills</a>
+            <a class="nav-link" href="#Projects">Projects</a>
+            <a class="nav-link" href="#Contact">Contact</a>
+          </div>
+
+          <div class="nav-actions">
+            <button
+              id="open-palette-btn"
+              class="icon-btn"
+              type="button"
+              aria-label="Quick navigation (Ctrl+K)"
+              title="Quick Jump (Ctrl+K)"
+            >
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <button
+              id="theme-toggle"
+              aria-label="Toggle dark or light theme"
+              class="icon-btn"
+              type="button"
+              title="Toggle theme"
+            >
+              <i class="fa-solid fa-sun"></i>
+            </button>
+
+            <button
+              id="hamburger"
+              class="icon-btn hamburger"
+              type="button"
+              aria-label="Toggle navigation menu"
+              aria-expanded="false"
+              aria-controls="nav-links"
+            >
+              <i class="fa-solid fa-bars"></i>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO SECTION (Sticky Expanding Showcase Track) -->
+      <section id="Home" class="hero-section">
+        <div class="hero-sticky-stage">
+          <div class="hero-bg-word" id="hero-bg-word" aria-hidden="true">
+            AMARNADH
+          </div>
+          <div class="section-shell hero-grid">
+            <div class="content-home" id="hero-copy">
+            <div class="hero-status">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>Java Full Stack Developer · UI/UX Designer</span>
+            </div>
+
+            <p class="hero-kicker">Hello, I'm</p>
+            <h1 class="hero-heading">Guntur Amarnadh</h1>
+            <p class="hero-role">
+              A passionate
+              <span class="typing-wrap">
+                <span class="typing" aria-live="polite"></span>
+                <span class="typing-cursor" aria-hidden="true">|</span>
+              </span>
+            </p>
+
+            <p class="hero-bio">
+              Building Spring Boot &amp; React applications and responsive Figma
+              interfaces across Codegnan IT Solutions and JMonks.
+            </p>
+
+            <div class="hero-cta-row">
+              <button id="open-contact" class="btn-primary ripple-btn" type="button">
+                <span>Hire Me</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+              <button id="hero-resume-btn" class="btn-secondary ripple-btn" type="button">
+                <i class="fa-regular fa-file-pdf"></i>
+                <span>View Resume</span>
+              </button>
+            </div>
+
+            <div class="social-links" aria-label="Social links">
+              <a
+                href="https://www.linkedin.com/in/amarnadh-guntur-as1329/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+              >
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a
+                href="https://github.com/amarnadh13"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                title="GitHub"
+              >
+                <i class="fab fa-github"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/amar__1329/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                title="Instagram"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a
+                href="https://www.facebook.com/profile.php?id=100052448534332"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                title="Facebook"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+            </div>
+          </div>
+
+            <div class="hero-visual">
+              <div class="portrait-frame" id="hero-portrait">
+                <img
+                  src="assets/profile.jpg"
+                  alt="Guntur Amarnadh portrait"
+                />
+                <div class="hero-stage-caption" id="hero-stage-caption">
+                  <span>Java Full Stack · UI/UX Designer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section id="About" class="about section-pad">
+        <div class="section-shell">
+          <!-- TomDeKoning-Style Scrubbed Gradient-Wave Statement -->
+          <h2 class="wave-statement" data-gradient-wave-text>
+            I craft responsive web experiences and build full-stack applications that turn ideas into reality.
+          </h2>
+
+          <div class="section-header-row" data-aos="fade-up">
+            <div>
+              <span class="section-eyebrow">01 / About</span>
+              <h2 class="title">About Me</h2>
+            </div>
+            <div class="segmented-switch" role="tablist" aria-label="About view">
+              <button
+                id="about-tab-story"
+                class="seg-btn active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+              >
+                Story
+              </button>
+              <button
+                id="about-tab-journey"
+                class="seg-btn"
+                type="button"
+                role="tab"
+                aria-selected="false"
+              >
+                Experience
+              </button>
+              <button
+                id="about-tab-credentials"
+                class="seg-btn"
+                type="button"
+                role="tab"
+                aria-selected="false"
+              >
+                Achievements
+              </button>
+              <button
+                id="about-tab-terminal"
+                class="seg-btn"
+                type="button"
+                role="tab"
+                aria-selected="false"
+              >
+                Terminal
+              </button>
+            </div>
+          </div>
+
+          <!-- Story Panel (Default Clean View) -->
+          <div id="about-story-panel" class="about-grid" data-aos="fade-up">
+            <div class="about-media-card surface-card">
+              <img
+                src="assets/developer.svg"
+                alt="Developer illustration"
+              />
+            </div>
+
+            <div class="about-copy">
+              <h3>Designing &amp; Engineering Full-Stack Solutions</h3>
+              <p>
+                I’m a B.Tech CSE graduate from Chalapathi Institute of
+                Engineering and Technology (CGPA 7.37/10.0), currently training
+                in Java Full Stack with DSA &amp; Gen AI at Codegnan IT
+                Solutions and building on hands-on web development internships
+                at JMonks and Edu Skills.
+              </p>
+              <p>
+                As a notable achievement outside software internships, I also
+                earned approximately <strong>$1,000</strong> across
+                <strong>Outlier, Mercor, and micro1</strong> through AI prompt
+                evaluation, data labeling, data annotation, and dual-model
+                side-by-side response evaluation.
+              </p>
+
+              <div class="about-meta-row">
+                <div class="meta-item">
+                  <span class="meta-label">Education</span>
+                  <strong>B.Tech CSE · 7.37 CGPA</strong>
+                </div>
+                <div class="meta-item">
+                  <span class="meta-label">Achievements</span>
+                  <strong>Yuva Sangam · ~$1,000 AI Eval</strong>
+                </div>
+                <div class="meta-item">
+                  <span class="meta-label">Guntur, AP, India</span>
+                  <strong id="live-clock" class="mono">--:--</strong>
+                </div>
+              </div>
+
+              <div class="about-cta-group">
+                <button
+                  id="about-preview-resume"
+                  class="btn-primary ripple-btn"
+                  type="button"
+                >
+                  <i class="fa-solid fa-eye"></i>
+                  <span>Preview CV</span>
+                </button>
+                <a
+                  href="assets/Amar_Resume.pdf"
+                  download="Guntur_Amarnadh_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-secondary ripple-btn"
+                >
+                  <i class="fa-solid fa-download"></i>
+                  <span>Download CV</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Journey Timeline Panel (Optional Tab) -->
+          <div id="about-journey-panel" class="journey-grid hidden"></div>
+
+          <!-- Credentials, Certs & Achievements Panel (Optional Tab) -->
+          <div id="about-credentials-panel" class="journey-grid hidden"></div>
+
+          <!-- Interactive Terminal Panel (Optional Tab) -->
+          <div id="about-terminal-panel" class="terminal-card surface-card hidden">
+            <div class="terminal-bar">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="terminal-title mono">amar@portfolio:~</span>
+              <button id="terminal-clear-btn" class="terminal-action" type="button">
+                Clear
+              </button>
+            </div>
+            <div id="terminal-output" class="terminal-output mono" aria-live="polite"></div>
+            <div class="terminal-quick-chips" aria-label="Quick terminal commands">
+              <button type="button" data-cmd="whoami">whoami</button>
+              <button type="button" data-cmd="ai">ai</button>
+              <button type="button" data-cmd="edu">edu</button>
+              <button type="button" data-cmd="skills">skills</button>
+              <button type="button" data-cmd="projects">projects</button>
+              <button type="button" data-cmd="help">help</button>
+            </div>
+            <form id="terminal-form" class="terminal-input-row">
+              <span class="mono prompt-prefix">$</span>
+              <input
+                id="terminal-input"
+                type="text"
+                class="mono"
+                placeholder="Type a command (try 'help')..."
+                autocomplete="off"
+                aria-label="Interactive terminal input"
+              />
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section class="skills section-pad" id="Skills">
+        <div class="section-shell">
+          <div class="section-header-row" data-aos="fade-up">
+            <div>
+              <span class="section-eyebrow">02 / Capabilities</span>
+              <h2 class="title">My Skills</h2>
+            </div>
+
+            <div class="skills-controls">
+              <div class="filter-pills" id="skill-filters" role="tablist" aria-label="Filter skills">
+                <button class="filter-btn active" data-filter="all" type="button">All</button>
+                <button class="filter-btn" data-filter="frontend" type="button">Frontend</button>
+                <button class="filter-btn" data-filter="design" type="button">Design</button>
+                <button class="filter-btn" data-filter="backend" type="button">Backend</button>
+                <button class="filter-btn" data-filter="ai" type="button">AI &amp; Data</button>
+                <button class="filter-btn" data-filter="tools" type="button">Tools</button>
+              </div>
+
+              <div class="segmented-switch" role="group" aria-label="Skills view mode">
+                <button id="view-grid-btn" class="seg-btn active" type="button" aria-pressed="true">
+                  Bars
+                </button>
+                <button id="view-radar-btn" class="seg-btn" type="button" aria-pressed="false">
+                  Radar
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div id="skills-grid" class="skills-grid"></div>
+
+          <div id="skills-radar-panel" class="skills-radar-panel hidden">
+            <div class="radar-layout surface-card">
+              <div class="radar-svg-wrap" id="radar-svg-container"></div>
+              <div class="radar-legend" id="radar-legend"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION (Sticky Pinned Editorial Strip) -->
+      <section id="Projects" class="projects section-pad wstrip">
+        <div id="projects-pin-track" class="wstrip-pin-track">
+          <div class="wstrip-sticky-pin">
+            <div class="section-shell">
+              <div class="section-header-row">
+                <div>
+                  <span class="section-eyebrow">03 / Selected Work</span>
+                  <h2 class="title">Projects</h2>
+                </div>
+
+                <div class="filter-pills" id="project-filters" role="tablist" aria-label="Filter projects">
+                  <button class="filter-btn active" data-filter="all" type="button">All</button>
+                  <button class="filter-btn" data-filter="fullstack" type="button">Full-Stack</button>
+                  <button class="filter-btn" data-filter="design" type="button">UI/UX</button>
+                </div>
+              </div>
+            </div>
+
+            <div id="work-strip" class="wstrip-fold">
+              <div class="wstrip-stage">
+                <h3
+                  id="wstrip-head"
+                  class="wstrip-head"
+                  aria-label="Projects I'm proud of."
+                >
+                  PROJECTS I'M<br />PROUD OF.
+                </h3>
+                <ul id="project-grid" class="wstrip-pile" role="list"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-shell">
+          <div class="github-bar surface-card" data-aos="fade-up">
+            <div class="github-identity">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              <div>
+                <strong>More code on GitHub</strong>
+                <span id="gh-subtitle">@amarnadh13</span>
+              </div>
+            </div>
+            <a
+              href="https://github.com/amarnadh13"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-secondary small"
+            >
+              <span>Explore Repositories</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scroll Direction & Velocity-Reactive Tech Marquee -->
+      <div class="scroll-marquee" aria-hidden="true">
+        <div id="scroll-marquee-track" class="scroll-marquee-track"></div>
+      </div>
+
+      <!-- CONTACT SECTION -->
+      <section class="contact section-pad" id="Contact">
+        <div class="section-shell">
+          <div class="contact-grid">
+            <div class="contact-lead">
+              <span class="section-eyebrow">04 / Contact</span>
+              <h2 class="title">Have any project in mind?</h2>
+              <p>
+                Seeking an entry-level Software Developer role in Java Full
+                Stack, React, or UI/UX. Reach out directly at
+                <a href="mailto:guntur.amarnadh@gmail.com" class="inline-link-btn">guntur.amarnadh@gmail.com</a>
+                or <a href="tel:+919381445297" class="inline-link-btn">+91 9381445297</a>.
+              </p>
+              <div class="contact-cta-row">
+                <button id="open-contact-2" class="btn-primary ripple-btn" type="button">
+                  <i class="fa-regular fa-paper-plane"></i>
+                  <span>Let's Chat</span>
+                </button>
+                <a
+                  href="https://www.linkedin.com/in/amarnadh-guntur-as1329/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-secondary"
+                >
+                  <i class="fab fa-linkedin-in"></i>
+                  <span>LinkedIn</span>
+                </a>
+                <button id="copy-portfolio-link" class="btn-ghost" type="button">
+                  <i class="fa-regular fa-copy"></i>
+                  <span>Copy Link</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="faq-card surface-card">
+              <h3>Quick Answers</h3>
+              <div class="faq-list" id="faq-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Back To Top Ring -->
+    <a href="#Home" class="back-to-top" aria-label="Back to top">
+      <svg class="progress-ring" viewBox="0 0 48 48" aria-hidden="true">
+        <circle class="progress-ring-bg" cx="24" cy="24" r="20"></circle>
+        <circle
+          id="back-to-top-ring"
+          class="progress-ring-fill"
+          cx="24"
+          cy="24"
+          r="20"
+        ></circle>
+      </svg>
+      <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+      <div class="section-shell footer-inner">
+        <span>
+          Created by <a href="#Home">Guntur Amarnadh</a> &copy;
+          <span id="footer-year">2026</span>
+        </span>
+        <div class="footer-right">
+          <button id="replay-intro-btn" class="inline-link-btn mono" type="button">
+            Replay Intro
+          </button>
+          <span class="footer-sep">&middot;</span>
+          <span class="footer-hint mono">Ctrl+K</span>
+        </div>
+      </div>
+
+      <div class="footer-watermark" aria-hidden="true">
+        <svg
+          class="footer-watermark-svg"
+          viewBox="0 0 1200 170"
+          preserveAspectRatio="xMidYMax meet"
+        >
+          <text
+            x="600"
+            y="148"
+            text-anchor="middle"
+            class="footer-watermark-text"
+          >
+            Amarnadh
+          </text>
+        </svg>
+      </div>
+    </footer>
+
+    <!-- Ask Amar Portfolio Assistant -->
+    <div class="assistant-widget">
+      <div id="bot-drawer" class="bot-drawer surface-card" aria-hidden="true">
+        <div class="bot-header">
+          <div class="bot-title-wrap">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <div>
+              <strong>Ask Amar Bot</strong>
+              <span>Quick portfolio guide</span>
+            </div>
+          </div>
+          <button id="bot-close" type="button" class="bot-close" aria-label="Close assistant">
+            &times;
+          </button>
+        </div>
+        <div id="bot-messages" class="bot-messages" aria-live="polite"></div>
+        <div id="bot-chips" class="bot-chips">
+          <button type="button" data-q="What are your achievements?">Achievements</button>
+          <button type="button" data-q="Top skills?">Top skills?</button>
+          <button type="button" data-q="Billing Software?">Billing App</button>
+          <button type="button" data-q="View resume">Resume</button>
+          <button type="button" data-q="Open to work?">Hire / Contact</button>
+        </div>
+        <form id="bot-form" class="bot-input-row">
+          <input
+            id="bot-input"
+            type="text"
+            placeholder="Ask about skills, projects, CV..."
+            autocomplete="off"
+            aria-label="Ask Amar Bot"
+          />
+          <button type="submit" aria-label="Send question">
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+
+      <button
+        id="bot-fab"
+        class="bot-fab"
+        type="button"
+        aria-label="Open portfolio assistant"
+        aria-expanded="false"
+        title="Ask Amar Bot"
+      >
+        <i class="fa-solid fa-comment-dots"></i>
+      </button>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+    <!-- CONTACT MODAL -->
+    <div id="contact-modal" class="modal" aria-hidden="true">
+      <div
+        class="modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+        <button
+          class="modal-close"
+          id="modal-close"
+          type="button"
+          aria-label="Close contact modal"
+        >
+          &times;
+        </button>
+        <div class="modal-header-block">
+          <span class="section-eyebrow">Direct Message</span>
+          <h2 id="modal-title">Send a Message</h2>
+          <p>Select a topic and send a message straight to my inbox.</p>
+        </div>
+
+        <div class="topic-chips" id="contact-topics" role="group" aria-label="Inquiry topic">
+          <button type="button" class="topic-chip active" data-topic="Job / Internship">
+            Job / Internship
+          </button>
+          <button type="button" class="topic-chip" data-topic="Web Development">
+            Web Project
+          </button>
+          <button type="button" class="topic-chip" data-topic="UI/UX Design">
+            UI/UX Design
+          </button>
+          <button type="button" class="topic-chip" data-topic="Collaboration">
+            Collaboration
+          </button>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required />
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required />
+          </div>
+          <div class="form-field">
+            <div class="label-row">
+              <label for="message">Message</label>
+              <span id="char-count" class="char-count mono">0 / 1000</span>
+            </div>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              maxlength="1000"
+              placeholder="Tell me about your project or role..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-buttons">
+            <button type="submit" id="contact-submit" class="btn-primary ripple-btn">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Send Message</span>
+            </button>
+            <button type="button" class="btn-ghost" id="modal-cancel">Cancel</button>
+          </div>
+          <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+
+    <!-- PROJECT CASE STUDY & GALLERY MODAL -->
+    <div id="projectModal" class="project-modal" aria-hidden="true">
+      <div
+        class="project-modal-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <div class="project-modal-header">
+          <div>
+            <span id="modalCategory" class="section-eyebrow"></span>
+            <h2 id="modalTitle"></h2>
+          </div>
+          <div class="project-modal-head-actions">
+            <a
+              id="modalLiveLink"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary small"
+            >
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span id="modalLiveLabel">Open Live</span>
+            </a>
+            <button class="close-btn" type="button" aria-label="Close project modal">
+              &times;
+            </button>
+          </div>
+        </div>
+
+        <div class="project-modal-body">
+          <div class="gallery-stage">
+            <div class="gallery-viewer">
+              <button class="nav prev" type="button" aria-label="Previous screenshot">
+                <i class="fa-solid fa-chevron-left"></i>
+              </button>
+              <img id="modalImage" alt="Project screenshot" />
+              <button class="nav next" type="button" aria-label="Next screenshot">
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+
+              <div class="gallery-controls-bar">
+                <span id="modalCaption" class="gallery-caption"></span>
+                <div class="gallery-meta-controls">
+                  <span id="modalCounter" class="mono slide-counter">1 / 1</span>
+                  <button
+                    id="modalPlayPause"
+                    class="gallery-ctrl-btn"
+                    type="button"
+                    aria-label="Pause or play slideshow"
+                  >
+                    <i class="fa-solid fa-pause"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="gallery-thumbs" id="modalThumbs" aria-label="Screen thumbnails"></div>
+          </div>
+
+          <aside class="case-study-sidebar">
+            <div class="case-block">
+              <h4>Overview</h4>
+              <p id="modalSummary"></p>
+            </div>
+            <div class="case-block">
+              <h4>Tech Stack</h4>
+              <div id="modalStack" class="stack-tags"></div>
+            </div>
+            <div class="case-block">
+              <h4>Key Highlights</h4>
+              <ul id="modalHighlights" class="highlights-list"></ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESUME PREVIEW MODAL -->
+    <div id="resume-modal" class="modal" aria-hidden="true">
+      <div
+        class="modal-content resume-modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="resume-modal-title"
+      >
+        <div class="resume-modal-header">
+          <div>
+            <span class="section-eyebrow">Resume</span>
+            <h2 id="resume-modal-title">Guntur Amarnadh — CV</h2>
+          </div>
+          <div class="resume-modal-actions">
+            <a
+              href="assets/Amar_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-secondary small"
+            >
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Tab</span>
+            </a>
+            <a
+              href="assets/Amar_Resume.pdf"
+              download="Guntur_Amarnadh_Resume.pdf"
+              class="btn-primary small"
+            >
+              <i class="fa-solid fa-download"></i>
+              <span>Download</span>
+            </a>
+            <button
+              class="modal-close static"
+              id="resume-modal-close"
+              type="button"
+              aria-label="Close resume modal"
+            >
+              &times;
+            </button>
+          </div>
+        </div>
+        <div class="resume-viewer-wrap" id="resume-viewer-wrap">
+          <div id="resume-pdf-status" class="resume-pdf-status mono" aria-live="polite">
+            Loading Guntur_Amarnadh_Resume.pdf...
+          </div>
+          <div id="resume-pdf-pages" class="resume-pdf-pages"></div>
+          <div id="resume-fallback-sheet" class="resume-sheet hidden">
+            <div class="resume-sheet-top">
+              <h3>GUNTUR AMARNADH</h3>
+              <p>
+                Guntur, Andhra Pradesh, India &middot; +91 9381445297 &middot;
+                guntur.amarnadh@gmail.com
+              </p>
+            </div>
+
+            <div class="resume-sheet-section">
+              <h4>Career Objective</h4>
+              <p>
+                Java Full Stack Developer skilled in Java, Spring Boot, REST
+                APIs, SQL, MySQL, Docker, and React. Built and deployed a
+                role-based billing system and responsive business websites.
+                Seeking an entry-level Software Developer role to contribute and
+                grow.
+              </p>
+            </div>
+
+            <div class="resume-sheet-section">
+              <h4>Education</h4>
+              <div class="resume-row">
+                <strong>Chalapathi Institute of Engineering and Technology</strong>
+                <span>2022 – 2026</span>
+              </div>
+              <p>B.Tech in Computer Science and Engineering (CGPA: 7.37/10.0)</p>
+            </div>
+
+            <div class="resume-sheet-section">
+              <h4>Experience</h4>
+              <div class="resume-row">
+                <strong>Codegnan IT Solutions — Java Full Stack &amp; Gen AI Training</strong>
+                <span>Oct 2026 – Present</span>
+              </div>
+              <ul>
+                <li>Training in Java, DSA, Spring Boot, React, SQL, MySQL, and Generative AI.</li>
+              </ul>
+
+              <div class="resume-row">
+                <strong>JMonks — Web Developer Intern</strong>
+                <span>Jun 2025 – Sep 2025</span>
+              </div>
+              <ul>
+                <li>Designed Apex English Institute website in Figma and built 5 responsive pages with WhatsApp &amp; call integration.</li>
+              </ul>
+
+              <div class="resume-row">
+                <strong>Edu Skills — Web Development Virtual Intern</strong>
+                <span>Jan 2024 – Mar 2024</span>
+              </div>
+              <ul>
+                <li>Completed web development tasks using HTML, CSS, and JavaScript.</li>
+              </ul>
+            </div>
+
+            <div class="resume-sheet-section">
+              <h4>Projects</h4>
+              <p>
+                <strong>Billing Software (Role-Based Spring Boot App):</strong>
+                15+ REST APIs, React client, MySQL/JPA, Admin &amp; User access,
+                Docker, Render deployment, 167 Git commits.
+              </p>
+              <p>
+                <strong>Apex English Institute Website:</strong>
+                Designed in Figma with 5 responsive pages and direct WhatsApp
+                &amp; call integration.
+              </p>
+            </div>
+
+            <div class="resume-sheet-section">
+              <h4>Certifications &amp; Achievements</h4>
+              <ul>
+                <li><strong>AI Model Evaluation Achievement:</strong> Earned ~$1,000 across Outlier, Mercor, and micro1 via prompt evaluation, data labeling, data annotation, and dual-model comparison.</li>
+                <li>AWS Academy (Cloud Foundations, Data Engineering), Forage (Adv. SWE Simulation), NPTEL (Java, Cloud, Entrepreneurship), Edu Skills (Web, AI-ML, Full Stack).</li>
+                <li>Selected for Yuva Sangam (Govt. of India Delhi Exchange); presented AP culture and interacted with the AICTE Chairman.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMMAND PALETTE MODAL (Ctrl + K) -->
+    <div id="command-palette" class="modal palette-overlay" aria-hidden="true">
+      <div class="palette-box" role="dialog" aria-modal="true" aria-label="Command palette">
+        <div class="palette-input-wrap">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input
+            id="palette-input"
+            type="text"
+            placeholder="Jump to section, project, or action..."
+            autocomplete="off"
+          />
+          <kbd>ESC</kbd>
+        </div>
+        <div id="palette-results" class="palette-results" role="listbox"></div>
+        <div class="palette-footer">
+          <span><kbd>↑</kbd><kbd>↓</kbd> Navigate</span>
+          <span><kbd>↵</kbd> Open</span>
+          <span><kbd>ESC</kbd> Close</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- External Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js" async></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" async></script>
+    <script type="module" src="javaScript/main.js"></script>
+  </body>
+</html>
